@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 1rem;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+}
+
+button {
+  padding: 10px;
+  margin: 5px;
+  background: #2ecc71;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.tab {
+  padding: 1rem;
+}
+
+.hidden {
+  display: none;
+}
+.exercise 
+{
+  border: 1px solid #333;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+.exercise {
+  border: 1px solid #333;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
